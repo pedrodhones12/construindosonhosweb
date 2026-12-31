@@ -19,26 +19,26 @@
 @media(max-width:950px){.detailed-builder-grid{grid-template-columns:320px minmax(0,1fr);gap:16px}.d-mock-header nav{gap:8px}.d-mock-hero{padding:30px 5%}.education-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.partnership-orbit{width:180px;height:180px}}
 @media(max-width:760px){.preview-cta-inner{grid-template-columns:1fr;gap:15px}.preview-cta-art{min-height:240px}.partnership-inner{grid-template-columns:40px 1fr}.partnership-orbit{grid-column:2;justify-self:start;margin:20px 0 0 20px}.preview-page-hero,.education-hero{padding:65px 7%;min-height:0}.preview-hero-orb,.education-hero-decoration{display:none}.preview-workspace{padding:55px 5%}.preview-workspace-heading{display:block}.detailed-builder-grid{grid-template-columns:1fr}.detailed-preview-column{position:static;grid-row:1}.detailed-controls{grid-row:2}.d-mock-header nav{display:none}.d-mock-menu{display:block}.d-mock-hero{grid-template-columns:1fr}.d-mock-cover{min-height:150px}.education-grid{grid-template-columns:1fr}.education-card ul{min-height:0}.d-mock-product-grid{grid-template-columns:1fr}.footer-nav{gap:13px 17px}}
 
-/* Galeria animada de nichos no rodapé */
-.footer-niche-showcase{position:relative;overflow:hidden;padding:64px 0 25px;background:linear-gradient(180deg,#f6f7ff 0%,#eef0fb 100%);border-top:1px solid #e6e8f3}
-.footer-niche-heading{max-width:1160px;margin:0 auto 28px;padding:0 28px;display:flex;justify-content:space-between;align-items:end;gap:25px}
-.footer-niche-heading h2{font:800 clamp(25px,3vw,36px)/1.15 Manrope;letter-spacing:-1.4px;color:#171d3c;margin:10px 0}
+/* Carrossel compacto e contínuo de nichos */
+.footer-niche-showcase{position:relative;overflow:hidden;padding:42px 0 20px;background:linear-gradient(180deg,#f6f7ff 0%,#eef0fb 100%);border-top:1px solid #e6e8f3}
+.footer-niche-heading{max-width:1160px;margin:0 auto 20px;padding:0 28px;display:flex;justify-content:space-between;align-items:end;gap:25px}
+.footer-niche-heading h2{font:800 clamp(23px,2.7vw,32px)/1.15 Manrope;letter-spacing:-1.2px;color:#171d3c;margin:8px 0}
 .footer-niche-heading h2 span{color:#8068e9}
-.footer-niche-heading p{font-size:11px;line-height:1.8;color:#777d91;max-width:520px;margin:0}
-.footer-niche-heading>a{flex:none;padding:12px 17px;border-radius:9px;background:#7259e8;color:white;font-size:10px;font-weight:800;box-shadow:0 8px 22px #7259e82a}
+.footer-niche-heading p{font-size:10px;line-height:1.7;color:#777d91;max-width:500px;margin:0}
+.footer-niche-heading>a{flex:none;padding:10px 14px;border-radius:9px;background:#7259e8;color:white;font-size:9px;font-weight:800}
 .niche-marquee{width:100%;overflow:hidden;outline-offset:-4px}
-.niche-marquee-track{display:flex;width:max-content;animation:nicheMarqueeMove 75s linear infinite;will-change:transform}
+.niche-marquee-track{display:flex;width:max-content;animation:nicheMarqueeMove 48s linear infinite;will-change:transform}
 .niche-marquee:hover .niche-marquee-track,.niche-marquee:focus-within .niche-marquee-track,.niche-marquee:focus .niche-marquee-track{animation-play-state:paused}
-.niche-marquee-group{display:flex;gap:16px;padding:8px}
-.niche-showcase-card{position:relative;display:block;flex:0 0 245px;width:245px;height:165px;overflow:hidden;border-radius:13px;background:#222945;box-shadow:0 12px 28px #151b3519;isolation:isolate}
-.niche-showcase-card img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .65s cubic-bezier(.2,.7,.2,1);filter:saturate(.88)}
-.niche-showcase-card:hover img{transform:scale(1.09)}
-.niche-showcase-overlay{position:absolute;inset:0;background:linear-gradient(180deg,#10152d00 15%,#10152dba 100%);z-index:1}
-.niche-showcase-label{position:absolute;z-index:2;left:15px;right:15px;bottom:13px;color:white;display:flex;flex-direction:column;gap:5px}
-.niche-showcase-label b{font:800 13px Manrope;text-shadow:0 2px 9px #0008}
-.niche-showcase-label small{font-size:9px;color:#e0e4f7;display:flex;justify-content:space-between;align-items:center}
-.niche-showcase-label i{font-style:normal;font-size:15px;color:#c6baff}
-.footer-niche-caption{max-width:1160px;margin:15px auto 0;padding:0 28px;display:flex;justify-content:space-between;gap:15px;color:#858ba0;font-size:9px}
+.niche-marquee-group{display:flex;gap:10px;padding:6px}
+.niche-showcase-card{position:relative;display:block;flex:0 0 158px;width:158px;height:94px;overflow:hidden;border-radius:9px;background:#222945;box-shadow:0 7px 18px #151b3519;isolation:isolate}
+.niche-showcase-card img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .5s ease;filter:saturate(.9)}
+.niche-showcase-card:hover img{transform:scale(1.08)}
+.niche-showcase-overlay{position:absolute;inset:0;background:linear-gradient(180deg,#10152d00 10%,#10152dbd 100%);z-index:1}
+.niche-showcase-label{position:absolute;z-index:2;left:9px;right:9px;bottom:8px;color:white;display:flex;flex-direction:column;gap:3px}
+.niche-showcase-label b{font:800 9px Manrope;text-shadow:0 2px 7px #0008}
+.niche-showcase-label small{font-size:7px;color:#e0e4f7;display:flex;justify-content:space-between;align-items:center}
+.niche-showcase-label i{font-style:normal;font-size:12px;color:#c6baff}
+.footer-niche-caption{max-width:1160px;margin:10px auto 0;padding:0 28px;display:flex;justify-content:space-between;gap:15px;color:#858ba0;font-size:8px}
 @keyframes nicheMarqueeMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.niche-marquee-track{animation:none}.niche-showcase-card img{transition:none}}
-@media(max-width:700px){.footer-niche-showcase{padding:45px 0 20px}.footer-niche-heading{padding:0 20px;display:block}.footer-niche-heading>a{display:inline-block;margin-top:18px}.niche-showcase-card{flex-basis:205px;width:205px;height:145px}.niche-marquee-track{animation-duration:65s}.footer-niche-caption{padding:0 20px;flex-direction:column;gap:5px}}
+@media(max-width:700px){.footer-niche-showcase{padding:32px 0 16px}.footer-niche-heading{padding:0 18px;display:block}.footer-niche-heading h2{font-size:23px}.footer-niche-heading>a{display:inline-block;margin-top:14px}.niche-showcase-card{flex-basis:140px;width:140px;height:84px}.niche-marquee-track{animation-duration:42s}.footer-niche-caption{padding:0 18px;flex-direction:column;gap:4px}}
