@@ -63,7 +63,7 @@ document.querySelector('#year').textContent = new Date().getFullYear();
 /* Pré-visualizador de sites: personalização em tempo real e exportação em PDF */
 (() => {
   const $ = id => document.getElementById(id);
-  const fields = ['brand-input','niche-input','headline-input','description-input','primary-color','background-color'];
+  if (!$('brand-input')) return;\n  const fields = ['brand-input','niche-input','headline-input','description-input','primary-color','background-color'];
   const updatePreview = () => {
     const brand = $('brand-input')?.value.trim() || 'Seu negócio';
     $('preview-brand').textContent = brand;
