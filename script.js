@@ -73,7 +73,6 @@ document.querySelector('#year').textContent = new Date().getFullYear();
     $('preview-description').textContent = $('description-input').value || 'Apresente seu trabalho e conecte-se com novos clientes.';
     $('mock-site').style.setProperty('--mock-primary', $('primary-color').value);
     $('mock-site').style.setProperty('--mock-background', $('background-color').value);
-    $('mock-logo').style.background = $('primary-color').value;
     $('builder-whatsapp').href = 'https://wa.me/557398135119?text=' + encodeURIComponent('Olá! Montei uma prévia de site para ' + brand + ', no segmento ' + $('niche-input').value + '. Gostaria de conversar sobre o desenvolvimento do projeto.');
   };
   fields.forEach(id => $(id)?.addEventListener('input', updatePreview));
